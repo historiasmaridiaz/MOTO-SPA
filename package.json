@@ -17,7 +17,9 @@
     "prepare-local": "node scripts/prepare-local.js",
     "migrate-v3": "node --env-file=.env scripts/migrate-v3.js",
     "migrate-v5": "node --env-file=.env scripts/migrate-v5.js",
-    "diagnose-ycloud": "node --env-file-if-exists=.env scripts/diagnose-ycloud.js"
+    "diagnose-ycloud": "node --env-file-if-exists=.env scripts/diagnose-ycloud.js",
+    "deploy:vercel": "node scripts/deploy-vercel.js",
+    "check:config": "node scripts/deploy-vercel.js --check"
   },
   "dependencies": {
     "pg": "^8.13.1"

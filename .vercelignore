@@ -10,3 +10,5 @@ private/
 *.crt
 *.key
 node_modules/
+
+.vercel/
