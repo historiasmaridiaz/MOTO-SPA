@@ -12,3 +12,5 @@ private/
 node_modules/
 
 .vercel/
+
+ACTUALIZAR_GMS_*.sql

@@ -19,7 +19,10 @@
     "migrate-v5": "node --env-file=.env scripts/migrate-v5.js",
     "diagnose-ycloud": "node --env-file-if-exists=.env scripts/diagnose-ycloud.js",
     "deploy:vercel": "node scripts/deploy-vercel.js",
-    "check:config": "node scripts/deploy-vercel.js --check"
+    "check:config": "node scripts/deploy-vercel.js --check",
+    "init:new-db": "node --env-file=.env scripts/init-new-db.js",
+    "verify:new-db": "node --env-file=.env scripts/verify-new-db.js",
+    "set:db-cert": "node scripts/set-db-cert.js"
   },
   "dependencies": {
     "pg": "^8.13.1"

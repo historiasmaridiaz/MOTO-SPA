@@ -11,3 +11,5 @@ private/
 *.pem
 *.crt
 *.key
+
+ACTUALIZAR_GMS_*.sql
